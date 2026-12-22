@@ -11,7 +11,7 @@ Gérer les notes d'une classe
 - Affichage de la liste des élèves
 - Ajout de notes à un élève
 - Calcul de la moyenne
-
+- Vérification des saisies (avec des notes uniquement  entre 0 et 20)
 
 ## Logiciels utilisées
 Java, Maven, NetBeans, Git, GitHub
