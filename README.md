@@ -5,7 +5,8 @@ Projet réalisé pour un TP sur Git et GitHub.
 
 ## Objectifs
 Gérer les notes d'une classe
-
+Calculer automatiquement la moyenne de chaque élève
+Utiliser Git et GitHub pour garder l'historique du projet
 ## Fonctionnalités réalisées
 - Ajout d'élèves
 - Affichage de la liste des élèves
