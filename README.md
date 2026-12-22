@@ -1,26 +1,14 @@
-# \# Gestion de notes
+# Gestion de notes
 
-# 
+## Contexte
+Projet réalisé pour un TP sur Git et GitHub.
 
-# \## Contexte
+## Objectifs
+Gérer les notes d'une classe
 
-# Projet réalisé pour un TP sur Git et GitHub
+## Fonctionnalités réalisées
+- Ajout d'élèves
+- Affichage de la liste des élèves
 
-# 
-
-# \## Objectifs
-
-# Gérer les notes d'une classe
-
-# 
-
-# \## Fonctionnalités réalisées
-
-# Création d'un élève
-
-# 
-
-# \## Logiciels utilisés
-
-# Java, Maven, NetBeans, Git, GitHub
-
+## Logiciels utilisées
+Java, Maven, NetBeans, Git, GitHub
