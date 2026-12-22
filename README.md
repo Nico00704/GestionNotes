@@ -14,5 +14,11 @@ Utiliser Git et GitHub pour garder l'historique du projet
 - Calcul de la moyenne
 - Vérification des saisies (avec des notes uniquement  entre 0 et 20)
 
-## Logiciels utilisées
+## Logiciels utilisées  
 Java, Maven, NetBeans, Git, GitHub
+
+## Ouvrir et exécuter le projet
+1 Installer le JDK 26et NetBeans
+2 Télécharger le dépôt
+3 Dans NetBeans : File, Open Project puis choisir le dossier du projet
+4 Cliquer sur Run
